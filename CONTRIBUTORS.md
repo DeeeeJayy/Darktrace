@@ -8,7 +8,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
 | Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
-| Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
+| Surbhee Sharma | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
 | Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
 | Add your name | [x](x) | x |
 
