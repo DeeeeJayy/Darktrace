@@ -1,0 +1,53 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+dbCreds.txt
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Node.js / Vite
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-single/
+/frontend/playwright-report/
+/frontend/test-results/
+/frontend/*.log
+npm-debug.log*
+/backend/*.log
+/backend/*.pid
+/frontend/*.pid
+/setup.log
+/backend/pdfs/
+
+# Local databases, runtime state, and generated evidence
+*.db
+*.sqlite
+*.sqlite3
+/tmp/
+/crawller/logs/
+/crawller/artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.tox/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini

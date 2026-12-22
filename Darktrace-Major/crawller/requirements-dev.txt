@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8.1
+pytest-asyncio>=0.23
+pytest-cov>=5.0
+respx>=0.21
+fakeredis>=2.21
+fastapi>=0.111
+uvicorn>=0.29
+ruff>=0.5

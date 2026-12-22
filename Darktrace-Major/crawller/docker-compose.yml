@@ -1,0 +1,85 @@
+# Development stack: Postgres (registry), Redis (broker + dedup), mock backend,
+# Celery worker + beat. For production point BACKEND_INGEST_URL at the real backend
+# and replace the default credentials / API key.
+x-app: &app
+  build: .
+  environment: &app-env
+    DATABASE_URL: postgresql+psycopg2://cyart:cyart@postgres:5432/darkweb
+    REDIS_URL: redis://redis:6379/0
+    BACKEND_INGEST_URL: http://mock-backend:8001/api/v1/ingest
+    BACKEND_API_KEY: ${BACKEND_API_KEY:-mock-api-key}
+    DEDUP_BACKEND: redis
+  depends_on:
+    postgres: {condition: service_healthy}
+    redis: {condition: service_healthy}
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: cyart
+      POSTGRES_PASSWORD: cyart
+      POSTGRES_DB: darkweb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cyart -d darkweb"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  mock-backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.mock
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  init-db:
+    <<: *app
+    command: ["python", "scripts/init_db.py"]
+    restart: "no"
+
+  load-sources:
+    <<: *app
+    command: ["python", "scripts/load_sources.py"]
+    depends_on:
+      init-db: {condition: service_completed_successfully}
+    restart: "no"
+
+  worker:
+    <<: *app
+    depends_on:
+      init-db: {condition: service_completed_successfully}
+      mock-backend: {condition: service_healthy}
+    volumes:
+      - crawl-data:/app/data
+    restart: unless-stopped
+
+  beat:
+    <<: *app
+    command: ["celery", "-A", "src.crawler.queue.celery_app", "beat", "-l", "INFO", "-s", "/tmp/celerybeat-schedule"]
+    depends_on:
+      init-db: {condition: service_completed_successfully}
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  crawl-data:

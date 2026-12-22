@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="csrf-token" content="{{ csrf_token }}">
+  <title>DarkTrace | Threat Intelligence</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">D</span><span>DARKTRACE<small>THREAT INTELLIGENCE</small></span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#overview"><span>◫</span> Overview</a>
+    <a class="nav" href="#findings"><span>⌕</span> Findings <b id="nav-count">0</b></a>
+    <div class="side-bottom"><span class="status-dot"></span> Local analyst workspace</div>
+  </aside>
+  <main>
+    <header><div class="crumb">Workspace <span>/</span> Overview</div><div class="header-right"><span class="live-dot" id="health-dot"></span><span id="health-text">CHECKING TOR</span><span class="user-label">{{ user.username }} · {{ user.role|upper }}</span><a class="header-link" href="/account/password">Password</a>{% if user.role == 'admin' %}<a class="header-link" href="/users">Users</a>{% endif %}<form method="post" action="/logout" class="header-logout"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button>Sign out</button></form></div></header>
+    <section class="page-heading" id="overview"><div><div class="eyebrow">THREAT MONITORING</div><h1>Overview</h1><p>Review public onion sites for indicators that need analyst attention.</p></div><div class="date-chip">LOCAL INTELLIGENCE</div></section>
+    <section class="stats">
+      <article class="stat-card"><div class="stat-top"><span>ACTIVE SCANS</span><span class="stat-icon cyan">◉</span></div><strong id="active-count">0</strong><small>currently running</small></article>
+      <article class="stat-card"><div class="stat-top"><span>PAGES REVIEWED</span><span class="stat-icon blue">▤</span></div><strong id="page-count">0</strong><small>across all scans</small></article>
+      <article class="stat-card"><div class="stat-top"><span>FLAGGED FINDINGS</span><span class="stat-icon amber">⚑</span></div><strong id="finding-count">0</strong><small>require human review</small></article>
+      <article class="stat-card"><div class="stat-top"><span>MULTI-INDICATOR PAGES</span><span class="stat-icon red">⌁</span></div><strong id="high-count">0</strong><small>heuristic matches only</small></article>
+    </section>
+    {% if user.role in ['admin','analyst'] %}<section class="scan-panel">
+      <div class="panel-title"><div><div class="eyebrow">NEW COLLECTION</div><h2>Start a scan</h2></div><span class="secure-tag">● TOR ROUTING</span></div>
+      <p class="panel-copy">Paste onion URLs or a public directory page that lists them. One URL per line. Directory pages are used only to extract onion links.</p>
+      <textarea id="urls" placeholder="http://exampleaddress.onion/&#10;https://public-directory.example/links"></textarea>
+      <div class="form-bottom"><span>Up to 30 seeds · max 15 pages per scan</span><button id="scan-btn" onclick="startScan()"><span>＋</span> Start scan</button></div>
+      <div id="message" class="message"></div>
+    </section>{% endif %}
+    {% if user.role == 'admin' %}<section class="rules-panel"><details><summary><span><span class="eyebrow">DETECTION CONFIGURATION</span><strong>Custom watch terms</strong></span><span class="subtle">Manage categories and phrases <b>⌄</b></span></summary><div class="rules-content"><p class="panel-copy">Add phrases to check on future scans. A phrase match is a review lead, not a determination that a page offers or contains something illegal.</p><form id="rule-form" onsubmit="addRule(event)"><label>Category<input id="rule-category" maxlength="60" placeholder="e.g. Stolen identities" required></label><label>Phrase to match<input id="rule-term" maxlength="80" placeholder="e.g. identity document scan" required></label><button type="submit">Add term</button></form><div id="rule-message" class="message"></div><div id="rules-list" class="rules-list"><span class="subtle">Loading rules…</span></div></div></details></section>{% endif %}
+    {% if user.role == 'admin' %}<section class="tor-panel"><div class="panel-title"><div><div class="eyebrow">NETWORK CONNECTION</div><h2>Tor configuration</h2></div><span id="tor-config-badge" class="tor-badge">CHECKING</span></div><p class="panel-copy">Configure DarkTrace to use or start a Tor SOCKS5 listener on this computer. Keep Tor or Tor Browser running while crawling.</p><div class="tor-form"><label>Mode<select id="tor-mode" onchange="toggleTorMode()"><option value="auto">Auto-detect 9050 / 9150</option><option value="custom">Manual SOCKS5 port</option></select></label><label>Host<input id="tor-host" value="127.0.0.1" readonly></label><label>Port<input id="tor-port" type="number" min="1" max="65535" value="9150"></label><button id="save-tor" onclick="saveTorConfig()">Save configuration</button><button id="start-tor" class="secondary-btn" onclick="startManagedTor()">Start local Tor</button><button id="test-tor" class="secondary-btn" onclick="testTorNetwork()">Test Tor network</button><button id="stop-tor" class="danger-btn" onclick="stopManagedTor()">Stop managed Tor</button></div><div id="tor-detail" class="tor-detail">Checking local Tor proxy…</div><div class="tor-help">Auto mode can use an existing Tor Browser or service. If neither exists, run <code>setup.ps1</code> to install the official Tor Expert Bundle into this project. <a href="https://www.torproject.org/download/" target="_blank" rel="noopener noreferrer">Tor downloads</a></div></section>{% endif %}
+    <section class="content-grid">
+      <div class="panel" id="findings"><div class="panel-title"><div><div class="eyebrow">ANALYST QUEUE</div><h2>Recent findings</h2></div><div class="queue-tools"><span class="subtle" id="finding-total">0 records</span><a class="export-btn" href="/api/export.csv">↓ Export CSV</a></div></div>
+        <div class="filters"><input id="search" placeholder="Search category, URL, evidence…" oninput="renderFindings()"><select id="category-filter" onchange="renderFindings()"><option value="">All categories</option></select><select id="status-filter" onchange="renderFindings()"><option value="">All review states</option><option>Needs review</option><option>Reviewed</option><option>Escalated</option><option>False positive</option></select></div>
+        <div class="table-wrap"><table><thead><tr><th>CATEGORY</th><th>SOURCE</th><th>INDICATORS</th><th>REVIEW</th><th>CAPTURED</th></tr></thead><tbody id="findings-body"><tr><td colspan="5" class="empty">No findings yet. Start a scan to populate the review queue.</td></tr></tbody></table></div>
+      </div>
+      <div class="panel scans-panel"><div class="panel-title"><div><div class="eyebrow">COLLECTION HISTORY</div><h2>Recent scans</h2></div><span class="subtle">Latest 50</span></div><div id="scans-list" class="scans-list"><div class="empty">No scans submitted.</div></div></div>
+    </section>
+    <footer>DarkTrace · Indicators are heuristic leads, not verified claims. Review source context before acting.</footer>
+  </main>
+  <div id="modal" class="modal" aria-hidden="true"><div class="modal-card"><div class="modal-head"><div><div class="eyebrow" id="modal-kicker">REVIEW</div><h2 id="modal-title">Finding details</h2></div><button class="close-btn" onclick="closeModal()" aria-label="Close">×</button></div><div id="modal-content"></div></div></div>
+  <script>window.DARKTRACE_ROLE={{ user.role|tojson }};</script><script src="/static/app.js"></script>
+</body></html>

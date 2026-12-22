@@ -1,0 +1,51 @@
+# Python environments, caches, and build output
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.tox/
+**/*.egg-info/
+**/build/
+**/dist/
+**/.coverage
+**/htmlcov/
+
+# Local configuration and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/*.secret
+**/*.pem
+**/*.key
+**/*.crt
+**/*.p12
+**/*.pfx
+**/dbCreds.txt
+
+# Databases and runtime data
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/tor_bundle/
+**/tor_data/
+**/tor_logs/
+**/tmp/
+**/logs/
+**/artifacts/
+**/qa-evidence/
+
+# Node.js dependencies and generated reports
+**/node_modules/
+**/playwright-report/
+**/test-results/
+npm-debug.log*
+
+# Application logs and operating system files
+**/*.log
+**/*.pid
+.DS_Store
+Thumbs.db
+Desktop.ini

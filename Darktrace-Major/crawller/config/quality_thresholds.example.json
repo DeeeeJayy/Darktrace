@@ -1,0 +1,7 @@
+{
+  "description": "Set these values only after the M2 reviewer agrees on acceptance thresholds.",
+  "min_success_rate": null,
+  "min_completeness": null,
+  "max_dedup_rate": null,
+  "min_throughput_records_per_second": null
+}

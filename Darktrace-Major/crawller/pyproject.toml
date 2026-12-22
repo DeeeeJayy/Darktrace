@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyart-m2-crawler"
+version = "1.0.0"
+description = "M2 crawling pipeline: authorized-source crawl, extract, normalize, dedupe, ingest"
+requires-python = ">=3.12,<3.14"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.1",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "respx>=0.21",
+    "fakeredis>=2.21",
+    "fastapi>=0.111",
+    "uvicorn>=0.29",
+    "ruff>=0.5",
+]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "--tb=short -ra"
+filterwarnings = [
+    "error::DeprecationWarning:src",
+    "ignore:SOCKS support in urllib3:Warning",
+    "ignore:Using .httpx. with .starlette.testclient:Warning",
+]
+
+[tool.coverage.run]
+source = ["src"]
+branch = false
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+exclude_lines = ["pragma: no cover", "if __name__ == .__main__.:"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["venv", ".venv", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]

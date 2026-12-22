@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+darktrace.db
+darktrace.db-shm
+darktrace.db-wal
+darktrace.secret
+tor_bundle/
+tor_data/
+tor_logs/
+*.tar.gz

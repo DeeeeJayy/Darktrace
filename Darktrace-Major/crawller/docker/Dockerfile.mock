@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+WORKDIR /app
+RUN pip install --no-cache-dir "fastapi>=0.111" "uvicorn>=0.29" "structlog>=24.1"
+COPY scripts/mock_backend.py .
+RUN useradd --create-home --uid 10001 appuser
+USER appuser
+EXPOSE 8001
+CMD ["uvicorn", "mock_backend:app", "--host", "0.0.0.0", "--port", "8001"]
