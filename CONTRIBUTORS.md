@@ -90,14 +90,8 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
 | Add your name | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
-<<<<<<< HEAD
-=======
 
-## Team leaders
 
-| Name | GitHub username | Email |
-| --- | --- | --- |
-| Add your name | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
-| Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
-| Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
+
+
 
