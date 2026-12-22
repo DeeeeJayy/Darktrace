@@ -66,7 +66,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [ChetanMalhotra66](https://github.com/ChetanMalhotra66) | chetanmalhotra666@gmail.com |
 | Add your name | [shivkumaarr](https://github.com/shivkumaarr) | shiv.kumar857007@gmail.com |
 | Add your name | [KuchangarTanush](https://github.com/KuchangarTanush) | tanushkuchangar@gmail.com |
-| Add your name | [tejamodepalli](https://github.com/tejamodepalli) | tejamodepalli24@gmail.com |
+| Teja Modepalli | [tejamodepalli](https://github.com/tejamodepalli) | tejamodepalli24@gmail.com |
 
 ### Pod 3
 
