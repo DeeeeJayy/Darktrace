@@ -43,7 +43,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Add your name | [mdkhaleelrahman2026-cyber](https://github.com/mdkhaleelrahman2026-cyber) | mdkhaleelrahman2026@gmail.com |
 | Add your name | [SakshamSrivastava92110](https://github.com/SakshamSrivastava92110) | sakshamsrivastava92110@gmail.com |
-| Add your name | [AbyssTraveler08](https://github.com/AbyssTraveler08) | princeamarkant9@gmail.com |
+| Amar Kant Yadav | [AbyssTraveler08](https://github.com/AbyssTraveler08) | princeamarkant9@gmail.com |
 | Add your name | [Gurpr33t04](https://github.com/Gurpr33t04) | aphide04@gmail.com |
 | Add your name | [HimanshuSinghAjraria](https://github.com/HimanshuSinghAjraria) | himanshuajraria@gmail.com |
 | Add your name | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
