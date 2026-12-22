@@ -2,6 +2,14 @@
 
 If your name is missing, edit only your own row and replace **Add your name** with the name you want displayed. Keep your GitHub username and email unchanged unless they are incorrect. GitHub's Contributors panel is based on recognized commits; adding a name here does not by itself add a profile to that panel.
 
+## Team leaders
+
+| Name | GitHub username | Email |
+| --- | --- | --- |
+| Add your name | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
+| Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
+| Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
+
 ## Module 1
 
 ### Pod 1
@@ -24,10 +32,10 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | Rahanepriti | rahanepriti32@gmail.com |
-| Add your name | Die-Another-Day | eeshan.agrawal.779@gmail.com |
-| Add your name | Dubey369 | ohmdubey1915@gmail.com |
-| Add your name | Arunshankar-K | arun1997mca@gmail.com |
+| Add your name | [Rahanepriti](https://github.com/Rahanepriti) | rahanepriti32@gmail.com |
+| Add your name | [Die-Another-Day](https://github.com/Die-Another-Day) | eeshan.agrawal.779@gmail.com |
+| Add your name | [Dubey369](https://github.com/Dubey369) | ohmdubey1915@gmail.com |
+| Add your name | [Arunshankar-K](https://github.com/Arunshankar-K) | arun1997mca@gmail.com |
 
 ### Pod 4
 
@@ -47,17 +55,17 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Add your name | [jaishree-1](https://github.com/jaishree-1) | jiyamehra770@gmail.com |
-| Add your name | uttkarshjha103 | Uttkarshjha101@gmail.com |
-| Add your name | Salim-208 | Salimchoudhary208@gmail.com |
-| Add your name | Khanumar10 | Umarameen096@gmail.com |
+| Add your name | [uttkarshjha103](https://github.com/uttkarshjha103) | Uttkarshjha101@gmail.com |
+| Add your name | [Salim-208](https://github.com/Salim-208) | Salimchoudhary208@gmail.com |
+| Add your name | [Khanumar10](https://github.com/Khanumar10) | Umarameen096@gmail.com |
 
 ### Pod 2
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Add your name | [ChetanMalhotra66](https://github.com/ChetanMalhotra66) | chetanmalhotra666@gmail.com |
-| Add your name | shivkumaarr | shiv.kumar857007@gmail.com |
-| Add your name | KuchangarTanush | tanushkuchangar@gmail.com |
+| Add your name | [shivkumaarr](https://github.com/shivkumaarr) | shiv.kumar857007@gmail.com |
+| Add your name | [KuchangarTanush](https://github.com/KuchangarTanush) | tanushkuchangar@gmail.com |
 | Add your name | [tejamodepalli](https://github.com/tejamodepalli) | tejamodepalli24@gmail.com |
 
 ### Pod 3
@@ -82,10 +90,3 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
 | Add your name | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
-
-## Team leaders
-
-| Name | GitHub username | Email |
-| --- | --- | --- |
-| Add your name | shubhamsahu96 | golu33sahu@gmail.com |
-| Add your name | DeeeeJayy | djeducationalmail@gmail.com |
