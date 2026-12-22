@@ -9,7 +9,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
 | Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
 | Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
-| Add your name | [x](x) | x |
+| Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
 | Add your name | [x](x) | x |
 
 ## Module 1
@@ -50,6 +50,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [Gurpr33t04](https://github.com/Gurpr33t04) | aphide04@gmail.com |
 | Add your name | [HimanshuSinghAjraria](https://github.com/HimanshuSinghAjraria) | himanshuajraria@gmail.com |
 | Add your name | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
+| Add your name | [ateeb-rahman10-CSh](https://github.com/ateeb-rahman10-CS) | ateeb.rahman10@gmail.com |
 
 ## Module 2
 
