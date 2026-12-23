@@ -91,7 +91,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Add your name | [shrajana28](https://github.com/shrajana28) | shrajanashetty280@gmail.com |
 | Abu Fahiz   | [abufahiz7-hue](https://github.com/abufahiz7-hue) | abufahiz7@gmail.com |
-| Add your name | [lucifer0xf](https://github.com/lucifer0xf) | shindevyankatesh5050@gmail.com |
+| Vyankatesh Shinde | [lucifer0xf](https://github.com/lucifer0xf) | shindevyankatesh5050@gmail.com |
 | Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | 1810.anushka@gmail.com |
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
