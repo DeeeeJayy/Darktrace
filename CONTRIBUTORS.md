@@ -22,7 +22,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Mayuresh Shinde | [Mayuresh305](https://github.com/Mayuresh305) | mayuresh.shinde3598@gmail.com |
 | Add your name | [subhamtridibeshdas](https://github.com/subhamtridibeshdas) | subhamtridibeshdas@gmail.com |
 | Add your name | [shruti-a-mehta](https://github.com/shruti-a-mehta) | shrutias2312@gmail.com |
-| Add your name | [dhavalsharma5567](https://github.com/dhavalsharma5567-creator) | dhavalsharma5567@gmail.com |
+| Dhaval Sharma | [dhavalsharma5567](https://github.com/dhavalsharma5567-creator) | dhavalsharma5567@gmail.com |
 
 ### Pod 2
 
