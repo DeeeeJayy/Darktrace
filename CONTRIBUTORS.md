@@ -83,7 +83,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [HirenRajodiya](https://github.com/HirenRajodiya) | hirenrajodiya2121@gmail.com |
 | Smeet Christian | [smeet-19](https://github.com/smeet-19) | smeetchristian1@gmail.com |
 | Sagar Kumar | [Sagar-Kr11](https://github.com/Sagar-Kr11) | sagar223346@gmail.com |
-| Add your name | [prince123358](https://github.com/prince123358) | avishkarsalve309@gmail.com |
+| Avishkar Salve | [prince123358](https://github.com/prince123358) | avishkarsalve309@gmail.com |
 
 ### Pod 4
 
