@@ -80,7 +80,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | 𝑱𝒖𝒏𝒆𝒍 𝑴𝒐𝒉𝒂𝒎𝒎𝒂𝒅 | [hexalpha](https://github.com/hexalpha) | junelmohmmad1234@gmail.com |
 | Add your name | [HirenRajodiya](https://github.com/HirenRajodiya) | hirenrajodiya2121@gmail.com |
 | Add your name | [smeet-19](https://github.com/smeet-19) | smeetchristian1@gmail.com |
-| Add your name | [Sagar-Kr11](https://github.com/Sagar-Kr11) | sagar223346@gmail.com |
+| Sagar Kumar | [Sagar-Kr11](https://github.com/Sagar-Kr11) | sagar223346@gmail.com |
 | Add your name | [prince123358](https://github.com/prince123358) | avishkarsalve309@gmail.com |
 
 ### Pod 4
