@@ -8,7 +8,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
 | Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
-| Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
+| Surbhee Sharma | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
 | Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
 | Parth Batham | [Parth101025r](https://github.com/Parth101025r) | bathamparth1@gmail.com |
 
@@ -90,7 +90,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [shrajana28](https://github.com/shrajana28) | shrajanashetty280@gmail.com |
 | Add your name | [abufahiz7-hue](https://github.com/abufahiz7-hue) | abufahiz7@gmail.com |
 | Add your name | [lucifer0xf](https://github.com/lucifer0xf) | shindevyankatesh5050@gmail.com |
-| Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | Email not provided |
+| Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | 1810.anushka@gmail.com |
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
 | Add your name | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
