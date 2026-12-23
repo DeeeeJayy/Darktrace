@@ -51,6 +51,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [HimanshuSinghAjraria](https://github.com/himanshuuajraria0) | himanshuajraria@gmail.com |
 | Add your name | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
 | Add your name | [ateeb-rahman10-CSh](https://github.com/ateeb-rahman10-CS) | ateeb.rahman10@gmail.com |
+| Anshu Kumari  | [anshukumarigupta2001-pixel](https://github.com/anshukumarigupta2001-pixel) |anshukumarigupta2001@gmail.com |
 
 ## Module 2
 
