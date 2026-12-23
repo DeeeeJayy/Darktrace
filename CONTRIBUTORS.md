@@ -7,10 +7,10 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
-| Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
-| Add your name | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
+| Jagadeeswar M | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
+| Surbhee Sharma | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
 | Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
-| Add your name | [x](x) | x |
+| Parth Batham | [Parth101025r](https://github.com/Parth101025r) | bathamparth1@gmail.com |
 
 ## Module 1
 
@@ -35,7 +35,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [Rahanepriti](https://github.com/Rahanepriti) | rahanepriti32@gmail.com |
+| Priti Rahane  | [Rahanepriti](https://github.com/Rahanepriti) | rahanepriti32@gmail.com |
 | Eeshan Garg | [Die-Another-Day](https://github.com/Die-Another-Day) | eeshan.agrawal.779@gmail.com |
 | Add your name | [Dubey369](https://github.com/Dubey369) | ohmdubey1915@gmail.com |
 | Add your name | [Arunshankar-K](https://github.com/Arunshankar-K) | arun1997mca@gmail.com |
@@ -49,7 +49,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Amar Kant Yadav | [AbyssTraveler08](https://github.com/AbyssTraveler08) | princeamarkant9@gmail.com |
 | Add your name | [Gurpr33t04](https://github.com/Gurpr33t04) | aphide04@gmail.com |
 | Add your name | [HimanshuSinghAjraria](https://github.com/himanshuuajraria0) | himanshuajraria@gmail.com |
-| Add your name | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
+| Manpreet Singh | [manpreet881449-arch](https://github.com/manpreet881449-arch) | manpreet.881449@gmail.com |
 | Add your name | [ateeb-rahman10-CSh](https://github.com/ateeb-rahman10-CS) | ateeb.rahman10@gmail.com |
 
 ## Module 2
@@ -58,9 +58,9 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [jaishree-1](https://github.com/jaishree-1) | jiyamehra770@gmail.com |
+| ***Jai Shree*** | [jaishree-1](https://github.com/jaishree-1) | jiyamehra770@gmail.com |
 | Add your name | [uttkarshjha103](https://github.com/uttkarshjha103) | Uttkarshjha101@gmail.com |
-| Add your name | [Salim-208](https://github.com/Salim-208) | Salimchoudhary208@gmail.com |
+| Salim Chaudhary | [Salim-208](https://github.com/Salim-208) | Salimchoudhary208@gmail.com |
 | Add your name | [Khanumar10](https://github.com/Khanumar10) | Umarameen096@gmail.com |
 
 ### Pod 2
@@ -69,7 +69,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Add your name | [ChetanMalhotra66](https://github.com/ChetanMalhotra66) | chetanmalhotra666@gmail.com |
 | Add your name | [shivkumaarr](https://github.com/shivkumaarr) | shiv.kumar857007@gmail.com |
-| Add your name | [KuchangarTanush](https://github.com/KuchangarTanush) | tanushkuchangar@gmail.com |
+| Kuchangar Tanush | [KuchangarTanush](https://github.com/KuchangarTanush) | tanushkuchangar@gmail.com |
 | Teja Modepalli | [tejamodepalli](https://github.com/tejamodepalli) | tejamodepalli24@gmail.com |
 
 ### Pod 3
@@ -77,10 +77,10 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Add your name | [beeralamanireddy62-devops](https://github.com/beeralamanireddy62-devops) | beeralamanireddy62@gmail.com |
-| Add your name | [hexalpha](https://github.com/hexalpha) | junelmohmmad1234@gmail.com |
+| 𝑱𝒖𝒏𝒆𝒍 𝑴𝒐𝒉𝒂𝒎𝒎𝒂𝒅 | [hexalpha](https://github.com/hexalpha) | junelmohmmad1234@gmail.com |
 | Add your name | [HirenRajodiya](https://github.com/HirenRajodiya) | hirenrajodiya2121@gmail.com |
 | Add your name | [smeet-19](https://github.com/smeet-19) | smeetchristian1@gmail.com |
-| Add your name | [Sagar-Kr11](https://github.com/Sagar-Kr11) | sagar223346@gmail.com |
+| Sagar Kumar | [Sagar-Kr11](https://github.com/Sagar-Kr11) | sagar223346@gmail.com |
 | Add your name | [prince123358](https://github.com/prince123358) | avishkarsalve309@gmail.com |
 
 ### Pod 4
@@ -90,7 +90,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Add your name | [shrajana28](https://github.com/shrajana28) | shrajanashetty280@gmail.com |
 | Add your name | [abufahiz7-hue](https://github.com/abufahiz7-hue) | abufahiz7@gmail.com |
 | Add your name | [lucifer0xf](https://github.com/lucifer0xf) | shindevyankatesh5050@gmail.com |
-| Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | Email not provided |
+| Anushka Mukherjee | [1810anushka](https://github.com/1810anushka) | 1810.anushka@gmail.com |
 | Add your name | [NasrathShaik002](https://github.com/NasrathShaik002) | nasrathshaik91@gmail.com |
 | Add your name | [rishi-03-08](https://github.com/rishi-03-08) | rishmitharavinder3@gmail.com |
 | Add your name | [arikala-23](https://github.com/arikala-23) | varunarikala@gmail.com |
