@@ -30,7 +30,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | --- | --- | --- |
 | Add your name | [Nickx8](https://github.com/Nickx8) | nikhilkalokhe50@gmail.com |
 | Add your name | [varunsahu258](https://github.com/varunsahu258) | varunsahu258@gmail.com |
-| Add your name | [Amir-Arks](https://github.com/Amir-Arks) | amirsheikh4747@gmail.com |
+| Md Amir Ashraf | [Amir-Arks](https://github.com/Amir-Arks) | amirsheikh4747@gmail.com |
 
 ### Pod 3
 
