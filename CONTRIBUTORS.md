@@ -7,7 +7,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 | Name | GitHub username | Email |
 | --- | --- | --- |
 | Shubham Sahu | [shubhamsahu96](https://github.com/shubhamsahu96) | golu33sahu@gmail.com |
-| Add your name | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
+| Jagadeeswar M | [DeeeeJayy](https://github.com/DeeeeJayy) | djeducationalmail@gmail.com |
 | Surbhee Sharma | [cyartprojectsurbhee-stack](https://github.com/cyartprojectsurbhee-stack) | cyartprojectsurbhee@gmail.com |
 | Add your name | [Ph4ntomMesh](https://github.com/Ph4ntomMesh) | Dprathmesh1910@gmail.com |
 | Parth Batham | [Parth101025r](https://github.com/Parth101025r) | bathamparth1@gmail.com |
