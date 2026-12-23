@@ -35,7 +35,7 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [Rahanepriti](https://github.com/Rahanepriti) | rahanepriti32@gmail.com |
+| Priti Rahane  | [Rahanepriti](https://github.com/Rahanepriti) | rahanepriti32@gmail.com |
 | Add your name | [Die-Another-Day](https://github.com/Die-Another-Day) | eeshan.agrawal.779@gmail.com |
 | Add your name | [Dubey369](https://github.com/Dubey369) | ohmdubey1915@gmail.com |
 | Add your name | [Arunshankar-K](https://github.com/Arunshankar-K) | arun1997mca@gmail.com |
