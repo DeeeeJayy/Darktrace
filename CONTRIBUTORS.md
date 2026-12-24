@@ -69,9 +69,9 @@ If your name is missing, edit only your own row and replace **Add your name** wi
 
 | Name | GitHub username | Email |
 | --- | --- | --- |
-| Add your name | [ChetanMalhotra66](https://github.com/ChetanMalhotra66) | chetanmalhotra666@gmail.com |
+| Chetan Malhotra | [ChetanMalhotra66](https://github.com/ChetanMalhotra66) | chetanmalhotra666@gmail.com |
 | Add your name | [shivkumaarr](https://github.com/shivkumaarr) | shiv.kumar857007@gmail.com |
-| ***Vatsal Gajjar*** | [vatsalgajjar05](https://github.com/vatsalgajjar05) | vatsalgajjar05@gmail.com |
+| Vatsal Gajjar | [vatsalgajjar05](https://github.com/vatsalgajjar05) | vatsalgajjar05@gmail.com |
 | Kuchangar Tanush | [KuchangarTanush](https://github.com/KuchangarTanush) | tanushkuchangar@gmail.com |
 | Teja Modepalli | [tejamodepalli](https://github.com/tejamodepalli) | tejamodepalli24@gmail.com |
 
